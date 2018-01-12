@@ -5,7 +5,7 @@ Tpclassifier is a Python library that contains functions to train and apply clas
 This wiki is aimed at providing a set of practical examples on how to use tpclassifier, especially the scripts provided with the library. Check out [ReadTheDocs](http://tpclassifier.readthedocs.io/en/latest/) for the detailed documentation of the functions in the library.
 
 ## Tpclassifier executables
-tpclassifier comes with a set of executable programs that use the functions in the library to provide an easy interface to train, test, and apply classifiers for pdf or CAS documents.
+tpclassifier comes with a set of executable programs that use the functions in the library to provide an easy interface to train, test, and apply classifiers for pdf or CAS documents. These programs can be found in the *bin* directory of the project.
 
 These are the programs included in the library:
 
