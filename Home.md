@@ -2,7 +2,7 @@ Welcome to the tpclassifer wiki!
 
 Tpclassifier is a Python library that contains functions to train and apply classifiers for textual documents. It is based on Python [scikit-learn](http://scikit-learn.org/stable/) library, and it provides an easy interface to train and use classifiers. In addition, tpclassifier includes functions to transform documents from pdf and [Textpresso](https://www.textpressocentral.org) CAS files (both generated from pdf or xml files) into text and simplify their management to create training and test sets for the classifiers.
 
-This wiki is aimed to provide a set of practical examples on how to use tpclassifier, especially the scripts provided with the library. Check out [ReadTheDocs](http://tpclassifier.readthedocs.io/en/latest/) for the detailed documentation of the functions in the library.
+This wiki is aimed at providing a set of practical examples on how to use tpclassifier, especially the scripts provided with the library. Check out [ReadTheDocs](http://tpclassifier.readthedocs.io/en/latest/) for the detailed documentation of the functions in the library.
 
 ## Tpclassifier executables
 tpclassifier comes with a set of executable programs that use the functions in the library to provide an easy interface to train, test, and apply classifiers for pdf or CAS documents.
