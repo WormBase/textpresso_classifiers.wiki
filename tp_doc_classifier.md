@@ -26,3 +26,15 @@ By passing the option -T (test) to the program, the classifier is automatically 
 $ python3 tp_doc_classifier.py -t /path/to/training/dir -T
 0.9\t1.0\t0.95
 ```
+## Use the classifier on new documents
+
+To predict the classes of a set of documents, use the option -p (predict) and pass a path to a directory containing a set of pdf or CAS files:
+
+```bash
+$ python3 tp_doc_classifier.py -t /path/to/training/dir -p /path/to/new/docs
+WBPaper00035228.pdf\t1
+WBPaper00045669.pdf\t0
+```
+
+Where the directory /path/to/new/docs contained the files WBPaper00035228.pdf and WBPaper00045669.pdf. The output of the program in this case is, for each document to classify, a line with the file name and the predicted class, separated by tab.
+
