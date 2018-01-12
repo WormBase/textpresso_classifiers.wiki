@@ -18,6 +18,8 @@ $ python3 tp_doc_classifier.py -t /path/to/training/dir -c /path/to/file/to/save
 
 Note that the trained classifier is not saved to file by default. The option -c is used to save the classifier.
 
+## Train and test a classifier
+
 By passing the option -T (test) to the program, the classifier is automatically trained using a random subset of 80% of the training set and is tested on the remaining 20% documents. The program returns the precision, recall and accuracy of the model calculated on the test set, separated by tab:
 
 ```bash
