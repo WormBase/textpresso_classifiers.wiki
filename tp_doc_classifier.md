@@ -55,4 +55,16 @@ WBPaper00035228.pdf\t1
 WBPaper00045669.pdf\t0
 ```
 
+## Save the set of features of the model and their score to file
 
+The vocabulary used for feature extraction (i.e., the set of n-grams used as features) and their score (the chi-squared values obtained through feature selection - if applied) can be saved to file by using the option -v:
+
+```bash
+$ python3 tp_doc_classifier.py -c /path/to/saved/classifier.pkl -v /path/to/vocabulary/file
+```
+
+The saved file will contain, for each feature of the classifier, one row with the text of the feature (n-gram) and its chi-squared score, separated by tab. If feature selection has not been applied to the classifier, the features will have all score equal to zero.
+
+## Combining the scenarios
+
+The scenarios described above can be combined together with the script, by providing the aforementioned options at the same time.
