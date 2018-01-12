@@ -13,10 +13,19 @@ These are some example use cases for the program:
 First of all, the documents must be placed in one directory with two sub-directories, the first named "positive" containing positive samples, and the second named "negative" for negative ones. Then, the path to the directory has to be passed as a parameter to the program with the option -t (train):
 
 ```bash
-$ python3 tp_doc_classifier.py -t /path/to/training/dir -c /path/to/file/to/save
+$ python3 tp_doc_classifier.py -t /path/to/training/dir -c /path/to/file/to/save -f pdf
 ```
 
-Note that the trained classifier is not saved to file by default. The option -c is used to save the classifier.
+Note that the trained classifier is not saved to file by default. The option -c is used to save the classifier. The option -f is used to specify the file type. If not specified, the default value is set to "pdf". See the help page for other possible values.
+
+### Model options
+There are several parameters that can be tuned while training the classifier:
+* model type (option -m): Specify the model to use for the classifier. Several models are available. See the help page for the full list.
+* tokenizer type (option -z): Specify the tokenizer to use for feature extraction (transformation of text documents into feature vectors). Two tokenizers are currently supported: BOW for a simple bag of words and TFIDF for Term Frequency-Inverse Document Frequency tokenizer.
+* ngram size (option -n): Use n-grams with the specified size. N-grams are features composed of multiple words that occurr close to each other in the text. This option controls the size of the n-gram. If set to 1, single words are used as features.
+* feature selection (option -b): Use only the k best features according to chi-squared feature selection method.
+* lemmatization (option -l): Whether to apply lemmatization before feature extraction.
+* include or exclude features manually (option -i and -e): Include (or exclude) a set of features (n-grams) specified in a file and separated by newlines.
 
 ## Train and test a classifier
 
@@ -37,4 +46,13 @@ WBPaper00045669.pdf\t0
 ```
 
 Where the directory /path/to/new/docs contained the files WBPaper00035228.pdf and WBPaper00045669.pdf. The output of the program in this case is, for each document to classify, a line with the file name and the predicted class, separated by tab.
+
+Note that in the previous example we used the program to train the classifier and predict the classes of new documents at the same time, but the prediction can also be performed from a previously saved classifier:
+
+```bash
+$ python3 tp_doc_classifier.py -c /path/to/saved/classifier.pkl -p /path/to/new/docs
+WBPaper00035228.pdf\t1
+WBPaper00045669.pdf\t0
+```
+
 
