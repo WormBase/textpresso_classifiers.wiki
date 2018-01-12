@@ -8,5 +8,6 @@ This wiki is aimed at providing a set of practical examples on how to use tpclas
 tpclassifier comes with a set of executable programs that use the functions in the library to provide an easy interface to train, test, and apply classifiers for pdf or CAS documents.
 
 These are the programs included in the library:
+
 [tp_doc_classifier.py](tp_doc_classifier)
 
