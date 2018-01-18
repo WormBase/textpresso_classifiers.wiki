@@ -12,3 +12,5 @@ These are the programs included in the library:
 [tp_doc_classifier.py](tp_doc_classifier)
 
 [convert_doc_to_txt.py](convert_doc_to_txt)
+
+[classifiers_comparison.py](classifiers_comparison)
