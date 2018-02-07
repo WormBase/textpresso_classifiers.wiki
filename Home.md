@@ -14,3 +14,15 @@ These are the programs included in the library:
 [convert_doc_to_txt.py](convert_doc_to_txt)
 
 [classifiers_comparison.py](classifiers_comparison)
+
+## Wormbase
+
+This section is specific for Wormbase curation classifiers.
+
+### Wormbase tools
+
+The package provides a set of scripts that are specifically designed for Wormbase. The main one, **tp_classification_pipeline.sh**, represents the classification pipeline of Textpresso CAS files for all papers in Wormbase. It is an incremental script that classifies new papers found in Textpresso cas directory and generates a report of the predictions.
+
+### Requirements for Wormbase classifiers
+
+[Definition of data type classes](Data Type Definitions)
