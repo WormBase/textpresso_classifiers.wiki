@@ -25,4 +25,4 @@ The package provides a set of scripts that are specifically designed for Wormbas
 
 ### Requirements for Wormbase classifiers
 
-[Definition of data type classes](Data type classes definitions)
+[Definition of data type classes](Data-type-classes-definitions)
