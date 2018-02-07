@@ -1,1 +1,23 @@
-TBD
+### Definition of "positive" class - which characteristics must a paper have to be classified as positive?
+
+#### Antibody
+add definition here!
+#### Catalyticact
+
+#### Expressioncluster
+
+#### Geneint
+
+#### Geneprod
+
+#### Genereg
+
+#### Newmutant
+
+#### Otherexpr
+
+#### Overexpr
+
+#### Rnai
+
+#### Seqchange
