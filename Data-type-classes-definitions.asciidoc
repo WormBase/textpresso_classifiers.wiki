@@ -4,6 +4,7 @@
 add definition here!
 
 #### Catalyticact
+A paper must report experimental results describing catalytic (i.e. enzymatic) activity for a gene product.
 
 #### Expressioncluster
 
