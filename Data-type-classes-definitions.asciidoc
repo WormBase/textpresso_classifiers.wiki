@@ -19,13 +19,13 @@ A paper must report experimental results describing catalytic (i.e. enzymatic) a
 #### Otherexpr
 A paper must report result from experiments that have been performed to locate a specific gene product within the anatomy (or life stage) of the nematode via conventional expression pattern analysis -i.e. reporter gene analysis, antibody staining, in situ hybridization (ISH), single molecule FISH, RT-PCR, qPCR, Northern and Western blotting. 
 
-* Examples of sentences flagged as SVM positive and curation negative (the rationale is that the sentence contains the same language that would be used to describe a bona fide new experiment)
-* * VD neurons were visualized with a Punc-25::gfp transgene, juIs76 [37], which is expressed in GABAergic neurons including the six DDs and 13 VDs, 18 of which extend commissures on the right side of the animal. 
-* * ehbp-1 is expressed in all somatic cells including neurons [33]. Furthermore, cell-specific transcriptome profiling indicated that fmo-1, fmo-4 and fmo-5 were expressed in embryonic and adult neurons, including motor neurons.
+* Examples of sentences flagged as SVM positive and curation negative (the rationale is that the sentence contains the same language that would be used to describe a bona fide new experiment) WBPaper00052994
+. VD neurons were visualized with a Punc-25::gfp transgene, juIs76 [37], which is expressed in GABAergic neurons including the six DDs and 13 VDs, 18 of which extend commissures on the right side of the animal. 
+. ehbp-1 is expressed in all somatic cells including neurons [33]. Furthermore, cell-specific transcriptome profiling indicated that fmo-1, fmo-4 and fmo-5 were expressed in embryonic and adult neurons, including motor neurons.
 
 * Examples of SVM positive, curation positive for which authors start from a previously described pattern and add just one sentence with additional findings:
-* * fmo-4::gf pwas expressed strongly in hypodermal cells, excluding the seam cells and vulval cells, consistent with previous studies. We also observed fmo-4::gfpexpression in cells in the ventral nerve cord. 
-* * Pfmo-5::fmo-5::gfp was expressed strongly in the intestine as previously reported. We also observed expression along the ventral nerve cord. 
+. fmo-4::gf pwas expressed strongly in hypodermal cells, excluding the seam cells and vulval cells, consistent with previous studies. We also observed fmo-4::gfpexpression in cells in the ventral nerve cord. 
+. Pfmo-5::fmo-5::gfp was expressed strongly in the intestine as previously reported. We also observed expression along the ventral nerve cord. 
 
 
 
