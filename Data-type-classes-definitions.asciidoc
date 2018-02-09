@@ -21,5 +21,6 @@ A paper must report experimental results describing catalytic (i.e. enzymatic) a
 #### Overexpr
 
 #### Rnai
+A paper must report results from an experiment that uses RNA interference to knockdown/alter gene expression.
 
 #### Seqchange
