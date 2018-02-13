@@ -14,6 +14,8 @@ A paper must report experimental results describing catalytic (i.e. enzymatic) a
 
 #### Genereg
 
+A paper must include data that demonstrates a relationship (or lack of relationship) between some sort of experimental treatment (eg. mutation in a gene or regulatory sequence, chemical treatment, environmental perturbation, etc.) and the expression levels of a gene/protein or localization of a protein.  Expression is often measured via RT-qPCR, reporter genes, northern and western blotting, etc.  Large scale assays such as microarray or RNAseq data are identified via GEO and curated by Wen, so I would consider papers that only include these experiments as "curation negative", but if the results are validated by RT-qPCR, etc., then I would curate the paper.    
+
 #### Newmutant
 
 #### Otherexpr
